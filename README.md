@@ -23,7 +23,7 @@ My focus is on developing reliable technology that helps the company operate eff
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,flask,fastapi,cpp,cs,dotnet,git,github,gitlab,docker,kubernetes,linux,bash,powershell,cloudflare,nginx,postgres,mongodb,mysql,redis,firebase,supabase,aws,azure,gcp,vite,webpack,figma,wordpress&perline=13" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,python,flask,fastapi,cpp,cs,dotnet,git,github,gitlab,docker,kubernetes,linux,bash,powershell,cloudflare,nginx,postgres,mongodb,mysql,redis,firebase,supabase,aws,azure,gcp,vite,webpack,figma,wordpress,vscode&perline=13" alt="Technology stack" />
 
 </div>
 
