@@ -1,10 +1,8 @@
 # Braze Jorgensen
 
-**Co-Founder & Director of Technology at KINGZ**
+**Co-Founder & Director of Technology at KingZ Cannabis Company LLC**
 
 ### About Me
-
-I'm Braze Jorgensen, Co-Founder and Director of Technology at KINGZ.
 
 I lead the technology behind the business, building and supporting the company's website, IT systems, employee software, and digital tools.
 
