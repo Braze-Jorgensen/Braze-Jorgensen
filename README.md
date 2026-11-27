@@ -4,18 +4,18 @@
 
 ### About Me
 
-I lead the technology behind the business, building and supporting the company's website, IT systems, employee software, and digital tools.
+I co-founded KingZ Cannabis Company LLC and lead the technology behind the business. I build and maintain the company's website, IT systems, employee software, and digital tools that support its operations.
 
-My work focuses on creating reliable technology that helps KINGZ operate, grow, and deliver a better experience for its customers and team.
+My focus is on developing reliable technology that helps the company operate efficiently, grow, and deliver a better experience for its customers and team.
 
 ---
 
 ### What I Do
 
-- **Web Development** — Building and maintaining the KINGZ website and digital presence.
+- **Web Development** — Building and maintaining the company's website and digital presence.
 - **IT Systems** — Developing and supporting the technology infrastructure behind the business.
-- **Employee Software** — Creating internal tools and software to support company operations.
-- **Digital Innovation** — Building new tools, applications, and interactive experiences.
+- **Employee Software** — Creating internal tools and applications to support company operations.
+- **Digital Innovation** — Developing new tools, applications, and interactive experiences.
 
 ---
 
@@ -33,14 +33,14 @@ My work focuses on creating reliable technology that helps KINGZ operate, grow, 
 
 | Project | Description |
 |---|---|
-| KINGZ Website | The company's digital presence and online storefront. |
-| KINGZ Employee Portal | Internal software and tools for company operations. |
-| Personal Game Projects | Interactive games and software development. |
+| KingZ Cannabis Company Website | The company's digital presence and online storefront. |
+| KingZ Employee Portal | Internal software and tools that support company operations. |
+| Personal Game Projects | Independent game development and interactive software projects. |
 
 ---
 
 <div align="center">
 
-**Building technology that moves KINGZ forward.**
+**Building technology that moves KingZ Cannabis Company forward.**
 
 </div>
